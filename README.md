@@ -27,7 +27,7 @@ Axios
 Sigue estos pasos para ejecutar el proyecto en tu entorno local:
 
 1. Clonar el repositorio
-   git clone "copir link del repocitorio"
+   git clone https://github.com/Heectorr90/DashForge.git
    cd dashforge
 2. Instalar dependencias
    npm install
