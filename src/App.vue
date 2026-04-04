@@ -165,8 +165,8 @@ import PropertiesPanel from "./components/builder/PropertiesPanel.vue";
 import { useBuilderStore } from "./stores/useBuilderStore";
 import { useStorage } from "./composables/useStorage";
 import { useAuthStore } from "./stores/auth";
-import Login from "./components/auth/Login.vue";
-import Register from "./components/auth/Register.vue";
+import Login from "./components/Auth/Login.vue";
+import Register from "./components/Auth/Register.vue";
 
 const store = useBuilderStore();
 const { save } = useStorage();
